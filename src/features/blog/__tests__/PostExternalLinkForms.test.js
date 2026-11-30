@@ -5,7 +5,7 @@ import EditPostPopup from "../components/EditPostPopup";
 const link = "https://example.com/article";
 const post = {
   _id: "post-1",
-  theme: "Web development",
+  theme: "Development",
   icon: "js",
   title: "An article",
   hashtags: ["node"],
@@ -19,7 +19,7 @@ function renderNewPost() {
   const view = render(
     <NewPostPopup isOpen onClose={jest.fn()} onAddPost={onAddPost} />,
   );
-  fireEvent.click(screen.getByRole("radio", { name: "Web development" }));
+  fireEvent.click(screen.getByRole("radio", { name: "Development" }));
   fireEvent.click(view.container.querySelector('input[value="js"]'));
   fireEvent.change(screen.getByPlaceholderText("Title"), {
     target: { value: "An article" },
