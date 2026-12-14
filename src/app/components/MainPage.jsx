@@ -16,6 +16,7 @@ import MainMenu from "./MainMenu";
 import ScrollHintMouse from "./ScrollHintMouse";
 import SkipLink from "./SkipLink";
 import NotFoundContent from "./NotFoundContent";
+import GetInTouch from "./GetInTouch";
 import isValidUrl from "../../shared/utils/isValidUrl";
 import { useSiteSettingsQuery } from "../../shared/queries/siteSettingsQueries";
 import mainHeroFallback from "../assets/main-hero.webp";
@@ -362,6 +363,7 @@ function MainPage({
             notFoundContent={<NotFoundContent />}
           />
         </section>
+        <GetInTouch onContactClick={onContactClick} />
       </main>
 
       <footer className="main-page__footer" id="contact">

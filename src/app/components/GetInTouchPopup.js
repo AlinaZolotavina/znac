@@ -1,4 +1,5 @@
 import Social from "../../features/blog/components/Social";
+import GetInTouchIcon from "./GetInTouchIcon";
 import Form from "./Form";
 import Input from "./Input";
 import TextArea from "./TextArea";
@@ -17,6 +18,7 @@ function GetInTouchPopup({
   onClose,
   onSubmit,
   theme = "main",
+  accentColor = "#c5e7bc",
 }) {
   const [visitorName, setVisitorName] = useState("");
   const [visitorNameError, setVisitorNameError] = useState("");
@@ -138,6 +140,7 @@ function GetInTouchPopup({
       <div
         ref={popupRef}
         className={dialogClassName}
+        style={isBlogTheme ? undefined : { "--main-accent-color": accentColor }}
         role="dialog"
         aria-modal="true"
         aria-labelledby="get-in-touch-title"
@@ -192,7 +195,7 @@ function GetInTouchPopup({
           />
         </Form>
         <div className="get-in-touch__icons">
-          <div className="get-in-touch__icon" />
+          <GetInTouchIcon theme={theme} className="get-in-touch__icon" />
           {isBlogTheme && <Social classname="get-in-touch" />}
         </div>
         <CloseButton

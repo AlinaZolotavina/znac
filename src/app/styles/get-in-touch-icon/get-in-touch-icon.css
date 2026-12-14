@@ -1,0 +1,40 @@
+.get-in-touch-icon_theme_main {
+  --get-in-touch-accent-light: color-mix(
+    in srgb,
+    var(--main-accent-color, #c5e7bc) 75%,
+    white
+  );
+  --get-in-touch-accent-lightest: color-mix(
+    in srgb,
+    var(--main-accent-color, #c5e7bc) 50%,
+    white
+  );
+}
+
+.get-in-touch-icon_theme_main .st2 {
+  fill: #aeb3b8;
+}
+
+.get-in-touch-icon_theme_main .st3 {
+  fill: #747a80;
+}
+
+.get-in-touch-icon_theme_main .st4 {
+  fill: #dfe2e5;
+}
+
+.get-in-touch-icon_theme_main .st7 {
+  fill: var(--main-accent-color, #c5e7bc);
+}
+
+.get-in-touch-icon_theme_main .st8 {
+  fill: var(--get-in-touch-accent-light, #d4edcd);
+}
+
+.get-in-touch-icon_theme_main .st6 {
+  fill: var(--get-in-touch-accent-lightest, #e2f3de);
+}
+
+.get-in-touch-icon_theme_main .st5 {
+  stroke: var(--get-in-touch-accent-lightest, #e2f3de);
+}
