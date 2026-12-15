@@ -3,6 +3,7 @@ import BlogPromo from "./BlogPromo";
 import LatestPosts from "./LatestPosts";
 import Projects from "./Projects";
 import BlogFooter from "./BlogFooter";
+import GetInTouch from "../../../app/components/GetInTouch";
 
 function BlogMainPage({
   loggedIn,
@@ -74,6 +75,7 @@ function BlogMainPage({
           onDeleteProjectButtonClick={onDeleteProjectButtonClick}
           isLoading={isProjectsLoading}
         />
+        <GetInTouch theme="blog" onContactClick={onContactClick} />
       </main>
       <BlogFooter />
     </div>

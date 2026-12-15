@@ -18,6 +18,8 @@
 @import url(./features/gallery/styles/home/home.css);
 @import url(./app/styles/main-page/main-page.css);
 @import url(./app/styles/scroll-hint-mouse/scroll-hint-mouse.css);
+@import url(./app/styles/get-in-touch-card/get-in-touch-card.css);
+@import url(./app/styles/get-in-touch-icon/get-in-touch-icon.css);
 @import url(./app/styles/main-nav/main-nav.css);
 @import url(./app/styles/main-menu/main-menu.css);
 @import url(./app/styles/contact-button/contact-button.css);

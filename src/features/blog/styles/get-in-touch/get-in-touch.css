@@ -16,8 +16,9 @@
   color: #0f1111;
 }
 
-.get-in-touch_theme_main .get-in-touch__icon {
-  background-image: url("../../../../app/assets/get-in-touch-icon.svg");
+.get-in-touch_theme_main {
+  background-color: #f3f7ff;
+  color: #000;
 }
 
 .get-in-touch_theme_main .get-in-touch__submit-btn {
@@ -25,8 +26,8 @@
   height: 40px;
   align-self: center;
   border-radius: 5px;
-  background-color: #2c2e2f;
-  color: #e8e8e8;
+  background-color: var(--main-accent-color, #c5e7bc);
+  color: #0f1111;
   font-size: 16px;
   font-weight: 400;
 }
@@ -36,12 +37,14 @@
 }
 
 .get-in-touch_theme_main .get-in-touch__submit-btn_disabled {
-  opacity: 0.6;
+  background-color: #808080;
+  color: #e8e8e8;
+  opacity: 1;
 }
 
 .get-in-touch_theme_main .get-in-touch__submit-btn_disabled:hover {
   cursor: not-allowed;
-  opacity: 0.6;
+  opacity: 1;
 }
 
 @media (max-width: 1280px) {

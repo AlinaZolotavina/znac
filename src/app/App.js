@@ -20,6 +20,7 @@ import MainPage from "./components/MainPage.jsx";
 import GetInTouchPopup from "./components/GetInTouchPopup.js";
 import NotFound from "./components/NotFound.js";
 import RouteSeo from "./components/RouteSeo.js";
+import { siteSettingsKeys } from "../shared/queries/siteSettingsQueries";
 
 import * as auth from "../shared/utils/auth.js";
 import {
@@ -173,6 +174,9 @@ function App() {
     stopLoading,
   });
   const getInTouchTheme = pathname.startsWith("/journal") ? "blog" : "main";
+  const contactAccentColor =
+    queryClient.getQueryData(siteSettingsKeys.all)?.colors?.accent?.value ||
+    "#c5e7bc";
 
   return (
     <QueryClientProvider client={queryClient}>
@@ -358,6 +362,7 @@ function App() {
           onClose={closeGetInTouchPopup}
           onSubmit={handleSendContactMessage}
           theme={getInTouchTheme}
+          accentColor={contactAccentColor}
         />
       </CurrentUserContext.Provider>
     </QueryClientProvider>
