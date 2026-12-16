@@ -17,6 +17,8 @@ export const mockApi = {
   editProject: jest.fn(),
   deleteProject: jest.fn(),
   getProjectHashtags: jest.fn(),
+  getCVs: jest.fn(),
+  editCV: jest.fn(),
   getSiteSettings: jest.fn(),
   updateHeroImage: jest.fn(),
   updateSignupEnabled: jest.fn(),
