@@ -302,6 +302,25 @@ class Api {
     });
   }
 
+  getCVs() {
+    return this._request("/cvs", {
+      method: "GET",
+    });
+  }
+
+  editCV(cvId, data) {
+    return this._request(`/cvs/${cvId}`, {
+      method: "PATCH",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({
+        newTitle: data.title,
+        newUrl: data.url,
+      }),
+    });
+  }
+
   getSiteSettings() {
     return this._request("/settings", {
       method: "GET",

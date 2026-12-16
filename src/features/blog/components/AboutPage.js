@@ -22,6 +22,7 @@ function AboutPage({
   onViewAllProjectsClick,
   onEditProjectButtonClick,
   onDeleteProjectButtonClick,
+  openModal,
   projectsNumber,
   isMenuOpen,
 }) {
@@ -53,7 +54,7 @@ function AboutPage({
           onEditProjectButtonClick={onEditProjectButtonClick}
           onDeleteProjectButtonClick={onDeleteProjectButtonClick}
         />
-        <CVs />
+        <CVs currentUser={currentUser} openModal={openModal} />
         <ReactPlayground />
       </main>
       <BlogFooter />

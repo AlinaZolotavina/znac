@@ -1,0 +1,24 @@
+.cv__tools {
+  display: flex;
+  align-items: center;
+}
+
+.cv__actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.cv__tools .blog-edit-btn {
+  width: 34px;
+  height: 34px;
+  margin: 0;
+  border: 1px solid #9a7bd9;
+  border-radius: 10px;
+  background-size: 16px 16px;
+}
+
+.cv__tools .blog-edit-btn:focus-visible {
+  outline: 2px solid #9a7bd9;
+  outline-offset: 2px;
+}
