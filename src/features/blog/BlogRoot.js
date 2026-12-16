@@ -245,6 +245,7 @@ function BlogRoot({
               onDeletePostButtonClick={handleDeletePostModalOpen}
               onEditProjectButtonClick={handleEditProjectPopupOpen}
               onDeleteProjectButtonClick={handleDeleteProjectModalOpen}
+              openModal={openModal}
               onHomeClick={moveToHomePage}
               onPostsClick={moveToPostsPage}
               onProjectsClick={moveToProjectsPage}
@@ -346,6 +347,7 @@ function BlogRoot({
               onViewAllProjectsClick={viewAllProjectsClick}
               onEditProjectButtonClick={handleEditProjectPopupOpen}
               onDeleteProjectButtonClick={handleDeleteProjectModalOpen}
+              openModal={openModal}
               projectsNumber={previewProjectsQuantity}
               isMenuOpen={isBlogMenuOpen}
             />

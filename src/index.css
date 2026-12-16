@@ -381,6 +381,7 @@
 @import url(./features/blog/styles/cv/__role/cv__role.css);
 @import url(./features/blog/styles/cv/__version/cv__version.css);
 @import url(./features/blog/styles/cv/__download-button/cv__download-button.css);
+@import url(./features/blog/styles/cv/__tools/cv__tools.css);
 @import url(./features/blog/styles/react-playground/react-playground.css);
 @import url(./features/blog/styles/react-playground/__header/react-playground__header.css);
 @import url(./features/blog/styles/react-playground/__title/react-playground__title.css);
